@@ -1,0 +1,186 @@
+/* src/components/CandidateCard.css */
+
+.candidate-card {
+  background: var(--white);
+  border-radius: 5px;
+  padding: 22px;
+  box-shadow: 0 1px 6px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  transition: box-shadow var(--transition), transform var(--transition);
+  position: relative;
+  border-top: 4px solid var(--ttu-green);
+  /* green top border — TTU primary color */
+  border-left: 1px solid var(--gray-light);
+  border-right: 1px solid var(--gray-light);
+  border-bottom: 1px solid var(--gray-light);
+}
+
+.candidate-card:hover {
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.13);
+  transform: translateY(-3px);
+}
+
+/* Highlight the card the voter chose */
+.candidate-card.my-vote {
+  border-top-color: var(--ttu-blue-mid);
+  background: #f0f7ff;
+}
+
+/* ── Position ribbon ─────────────────────────────────── */
+.candidate-position {
+  position: absolute;
+  top: 0;
+  left: 0;
+  background: var(--ttu-green);
+  color: var(--white);
+  font-size: 0.7rem;
+  font-weight: 700;
+  padding: 3px 12px 3px 10px;
+  border-radius: 0 0 8px 0;
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+}
+
+.candidate-card.my-vote .candidate-position {
+  background: var(--ttu-blue-mid);
+}
+
+/* ── Photo ───────────────────────────────────────────── */
+.candidate-img-wrap {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  position: relative;
+  margin-top: 16px;
+  /* clear the ribbon */
+}
+
+.candidate-img {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid var(--ttu-green);
+  display: block;
+}
+
+.candidate-card.my-vote .candidate-img {
+  border-color: var(--ttu-blue-mid);
+}
+
+.candidate-img-fallback {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  background: var(--ttu-green);
+  color: var(--white);
+  font-size: 2.4rem;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Open Sans', sans-serif;
+}
+
+/* Checkmark badge for voted candidate */
+.voted-checkmark {
+  position: absolute;
+  bottom: 2px;
+  right: 2px;
+  width: 26px;
+  height: 26px;
+  background: var(--ttu-blue-mid);
+  color: var(--white);
+  font-weight: 700;
+  font-size: 0.85rem;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid var(--white);
+}
+
+/* ── Info ────────────────────────────────────────────── */
+.candidate-info {
+  text-align: center;
+  width: 100%;
+}
+
+.candidate-name {
+  font-family: 'Open Sans', sans-serif;
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--text-dark);
+  margin-bottom: 6px;
+}
+
+.candidate-motto {
+  font-size: 0.83rem;
+  color: var(--text-mid);
+  font-style: italic;
+  line-height: 1.5;
+  margin-bottom: 12px;
+  padding: 0 4px;
+}
+
+/* Vote count display */
+.candidate-votes {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: var(--ttu-green-bg);
+  border: 1px solid #a5d6a7;
+  border-radius: 20px;
+  padding: 4px 14px;
+}
+
+.votes-count {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--ttu-green-dark);
+}
+
+.votes-label {
+  font-size: 0.78rem;
+  color: var(--ttu-green);
+  font-weight: 500;
+}
+
+/* ── Vote Button ─────────────────────────────────────── */
+.vote-btn {
+  width: 100%;
+  justify-content: center;
+  padding: 10px;
+  font-size: 0.88rem;
+  border-radius: 4px;
+  background: var(--ttu-green);
+  color: var(--white);
+}
+
+.vote-btn:hover:not(:disabled) {
+  background: var(--ttu-green-dark);
+  box-shadow: 0 3px 10px rgba(46, 125, 50, 0.3);
+}
+
+.vote-btn.voted {
+  background: var(--ttu-blue-mid);
+}
+
+.vote-btn:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+/* Small inline spinner inside button */
+.small-spinner {
+  display: inline-block;
+  width: 13px;
+  height: 13px;
+  border: 2px solid rgba(255, 255, 255, 0.35);
+  border-top-color: #fff;
+  border-radius: 50%;
+  animation: spin 0.7s linear infinite;
+}

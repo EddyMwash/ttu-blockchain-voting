@@ -1,0 +1,138 @@
+/* src/pages/AdminLogin.css */
+
+.al-root {
+    min-height: 100vh;
+    background: #f0f0f0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+/* ── Card ─────────────────────────────────────────── */
+.al-card {
+    background: #ffffff;
+    width: 100%;
+    max-width: 420px;
+    border-radius: 6px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+    overflow: hidden;
+}
+
+/* ── Blue header — admin theme ───────────────────── */
+.al-header {
+    background: var(--ttu-blue);
+    padding: 28px 20px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+.al-crest {
+    width: 90px;
+    height: 90px;
+    filter: drop-shadow(0 2px 6px rgba(0, 0, 0, 0.2));
+}
+
+.al-title {
+    color: #ffffff;
+    font-family: 'Open Sans', sans-serif;
+    font-size: 1.3rem;
+    font-weight: 700;
+    margin: 0;
+}
+
+.al-subtitle {
+    color: rgba(255, 255, 255, 0.75);
+    font-size: 0.82rem;
+    margin: 0;
+}
+
+/* ── Form ─────────────────────────────────────────── */
+.al-form {
+    padding: 28px 32px 24px;
+}
+
+.al-field {
+    margin-bottom: 18px;
+}
+
+.al-field label {
+    display: block;
+    font-size: 0.88rem;
+    font-weight: 600;
+    color: var(--text-dark);
+    margin-bottom: 6px;
+}
+
+.al-field input {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #cccccc;
+    border-radius: 4px;
+    font-size: 0.92rem;
+    font-family: 'Roboto', sans-serif;
+    color: var(--text-dark);
+    background: #f9f9f9;
+    transition: border 0.2s;
+}
+
+.al-field input:focus {
+    outline: none;
+    border-color: var(--ttu-blue-mid);
+    background: #ffffff;
+}
+
+/* ── Button ──────────────────────────────────────── */
+.al-btn {
+    width: 100%;
+    padding: 12px;
+    background: var(--ttu-blue-mid);
+    color: #ffffff;
+    border: none;
+    border-radius: 4px;
+    font-size: 1rem;
+    font-weight: 600;
+    font-family: 'Roboto', sans-serif;
+    cursor: pointer;
+    transition: background 0.2s;
+    margin-top: 6px;
+}
+
+.al-btn:hover {
+    background: var(--ttu-blue);
+}
+
+.al-btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+/* ── Error ───────────────────────────────────────── */
+.al-error {
+    background: #ffebee;
+    color: #c62828;
+    border-left: 4px solid #c62828;
+    padding: 8px 12px;
+    border-radius: 4px;
+    font-size: 0.85rem;
+    margin-bottom: 14px;
+}
+
+/* ── Back link ───────────────────────────────────── */
+.al-back-link {
+    margin-top: 20px;
+    font-size: 0.85rem;
+}
+
+.al-back-link a {
+    color: var(--ttu-blue-mid);
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.al-back-link a:hover {
+    text-decoration: underline;
+}

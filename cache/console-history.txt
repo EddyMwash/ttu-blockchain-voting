@@ -1,0 +1,4 @@
+for(let i = 1; i <= 6; i++) { const c = await voting.getCandidate(i); console.log(`${c[1]}: ${c[6].toString()} votes`) }
+const c = await voting.getCandidate(1); console.log(c)
+for(let i = 1; i <= 6; i++) { const c = await voting.getCandidate(i); console.log(`${c.name}: ${c.voteCount.toString()} votes`) }
+const voting = await ethers.getContractAt("Voting", "0x5FbDB2315678afecb367f032d93F642f64180aa3")

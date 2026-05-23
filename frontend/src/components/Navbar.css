@@ -1,0 +1,121 @@
+/* src/components/Navbar.css */
+
+.ttu-navbar {
+  background: var(--ttu-blue);
+  height: 56px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.25);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.ttu-navbar-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 20px;
+}
+
+/* ── Brand ─────────────────────────────────────── */
+.ttu-navbar-brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.ttu-brand-text {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.25;
+}
+
+.ttu-brand-name {
+  font-family: 'Open Sans', sans-serif;
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--white);
+}
+
+.ttu-brand-sub {
+  font-size: 0.72rem;
+  color: rgba(255, 255, 255, 0.6);
+}
+
+/* ── Right side ─────────────────────────────────── */
+.ttu-navbar-right {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.ttu-welcome {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.85rem;
+  color: rgba(255, 255, 255, 0.9);
+  font-weight: 500;
+}
+
+.wallet-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #69f0ae;
+  flex-shrink: 0;
+  animation: pulse 2s ease-in-out infinite;
+}
+
+@keyframes pulse {
+
+  0%,
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+
+  50% {
+    opacity: 0.5;
+    transform: scale(0.85);
+  }
+}
+
+/* ── Admin button ───────────────────────────────── */
+.ttu-admin-btn {
+  background: var(--ttu-gold, #f9a825);
+  color: var(--navy, #0b2545);
+  border: none;
+  padding: 6px 16px;
+  border-radius: 3px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  cursor: pointer;
+  letter-spacing: 0.5px;
+  transition: all 0.2s;
+  font-family: 'Roboto', sans-serif;
+}
+
+.ttu-admin-btn:hover {
+  background: #f0d060;
+  transform: translateY(-1px);
+}
+
+/* ── Disconnect/Logout ──────────────────────────── */
+.ttu-disconnect {
+  font-size: 0.78rem;
+  padding: 5px 14px;
+  border-radius: 3px;
+}
+
+@media (max-width: 560px) {
+  .ttu-brand-sub {
+    display: none;
+  }
+
+  .ttu-welcome {
+    display: none;
+  }
+}

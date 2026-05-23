@@ -1,0 +1,172 @@
+[
+  {
+    "id": 1,
+    "name": "kirarei brian",
+    "email": "kirarei.brian@students.ttu.ac.ke",
+    "regNumber": "IC211-0113/2022",
+    "school": "School of Science and Informatics",
+    "hasVoted": {
+      "Guild President": 2,
+      "Secretary General": 3,
+      "Finance Secretary": 6
+    }
+  },
+  {
+    "id": 2,
+    "name": "mwangi edwin",
+    "email": "mwangi.edwin@students.ttu.ac.ke",
+    "regNumber": "IC211-0258/2021",
+    "school": "School of Science and Informatics",
+    "hasVoted": {
+      "Guild President": 1,
+      "Secretary General": 3,
+      "Finance Secretary": 6
+    }
+  },
+  {
+    "id": 3,
+    "name": "mwangi edw0n",
+    "email": "mwangi.edw0n@students.ttu.ac.ke",
+    "regNumber": "IC211-0258/2022",
+    "school": "School of Science and Informatics",
+    "hasVoted": {
+      "Guild President": 1,
+      "Secretary General": 4,
+      "Finance Secretary": 5
+    }
+  },
+  {
+    "id": 4,
+    "name": "mwangi edwim",
+    "email": "mwangi.edwim@students.ttu.ac.ke",
+    "regNumber": "IC211-0250/2021",
+    "school": "School of Science and Informatics",
+    "hasVoted": {
+      "Guild President": 1,
+      "Secretary General": 3,
+      "Finance Secretary": 5
+    }
+  },
+  {
+    "id": 5,
+    "name": "mwangi tony",
+    "email": "mwangi.tony@students.ttu.ac.ke",
+    "regNumber": "IC211-0290/2021",
+    "school": "School of Science and Informatics",
+    "hasVoted": {
+      "Guild President": 1,
+      "Secretary General": 3,
+      "Finance Secretary": 6
+    }
+  },
+  {
+    "id": 6,
+    "name": "mwangi makai",
+    "email": "mwangi.makai@students.ttu.ac.ke",
+    "regNumber": "IC211-0257/2022",
+    "school": "School of Science and Informatics",
+    "hasVoted": {
+      "Guild President": 1,
+      "Secretary General": 4,
+      "Finance Secretary": 5
+    }
+  },
+  {
+    "id": 7,
+    "name": "test user",
+    "email": "test.user@students.ttu.ac.ke",
+    "regNumber": "IC211-9999/2022",
+    "school": "School of Science and Informatics",
+    "hasVoted": {}
+  },
+  {
+    "id": 8,
+    "name": "makai daniel",
+    "email": "makai.daniel@students.ttu.ac.ke",
+    "regNumber": "IC211-0256/2022",
+    "school": "School of Science and Informatics",
+    "hasVoted": {
+      "Guild President": 2,
+      "Secretary General": 3,
+      "Finance Secretary": 6
+    }
+  },
+  {
+    "id": 9,
+    "name": "mwangi edwiN",
+    "email": "mwangi.edwiN@students.ttu.ac.ke",
+    "regNumber": "IC211-0258/2021",
+    "school": "School of Science and Informatics",
+    "hasVoted": {
+      "Guild President": 1,
+      "Secretary General": 4,
+      "Finance Secretary": 5
+    }
+  },
+  {
+    "id": 10,
+    "name": "Mwangi edwin",
+    "email": "Mwangi.edwin@students.ttu.ac.ke",
+    "regNumber": "IC211-0248/2023",
+    "school": "School of Science and Informatics",
+    "hasVoted": {
+      "Guild President": 1,
+      "Secretary General": 4,
+      "Finance Secretary": 6
+    }
+  },
+  {
+    "id": 11,
+    "name": "mwa tony",
+    "email": "mwa.tony@students.ttu.ac.ke",
+    "regNumber": "BE677-9876/2022",
+    "school": "",
+    "hasVoted": {}
+  },
+  {
+    "id": 12,
+    "name": "nzole win",
+    "email": "nzole.win@students.ttu.ac.ke",
+    "regNumber": "SE218-2818/2025",
+    "school": "",
+    "hasVoted": {
+      "Guild President": 1,
+      "Secretary General": 4,
+      "Finance Secretary": 5
+    }
+  },
+  {
+    "id": 13,
+    "name": "kambe ruth",
+    "email": "kambe.ruth@students.ttu.ac.ke",
+    "regNumber": "SE218-3213/2025",
+    "school": "",
+    "hasVoted": {
+      "Guild President": 1,
+      "Secretary General": 3,
+      "Finance Secretary": 6
+    }
+  },
+  {
+    "id": 14,
+    "name": "makai daniell",
+    "email": "makai.daniell@students.ttu.ac.ke",
+    "regNumber": "IC211-0222/2022",
+    "school": "School of Science and Informatics",
+    "hasVoted": {
+      "Guild President": 1,
+      "Secretary General": 3,
+      "Finance Secretary": 5
+    }
+  },
+  {
+    "id": 15,
+    "name": "mwash edwin",
+    "email": "mwash.edwin@students.ttu.ac.ke",
+    "regNumber": "IC211-0000/2021",
+    "school": "School of Science and Informatics",
+    "hasVoted": {
+      "Guild President": 2
+    }
+  }
+]
